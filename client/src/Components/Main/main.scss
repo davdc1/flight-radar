@@ -1,0 +1,129 @@
+.test-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+
+    .upper {
+        .inputs {
+
+            margin-top: 20px;
+            display: flex;
+            // flex-direction: column;
+            gap: 10px;
+            align-items: stretch;
+
+
+
+            .by-aircraft {
+                display: flex;
+                align-items: stretch;
+
+                .get-data-btn {
+                    border: none;
+                    background-color: #1877f2;
+                    color: white;
+                    padding: 10px;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    font-weight: 600;
+                    margin-right: 10px;
+                }
+
+            }
+
+
+            .range-data {
+                display: flex;
+                align-items: stretch;
+
+
+                .get-data-btn {
+
+                    border: none;
+                    background-color: #1877f2;
+                    color: white;
+                    padding: 10px;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    font-weight: 600;
+                    margin-right: 20px;
+                }
+
+                label {
+                    align-self: center;
+                    margin-left: 10px;
+                }
+            }
+        }
+    }
+
+    .middle {
+        width: 95%;
+        height: 70%;
+        margin: 20px 0;
+        // box-sizing: border-box;
+        border: 1px solid #ccc;
+        background-color: #f5f5f5;
+
+        position: relative;
+
+        overflow-y: hidden;
+    }
+
+    .lower {}
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+
+
+
+    .test-page-wrapper {
+
+
+
+        .upper {
+            .inputs {
+                flex-direction: column;
+                gap: 10px;
+
+                .by-aircraft {
+                    border-bottom: 1px solid #ababab;
+                    padding-bottom: 10px;
+                }
+
+            }
+        }
+
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+
+    .test-page-wrapper {
+        .upper {
+            .inputs {
+                // flex-direction: column;
+
+                .by-aircraft,
+                .range-data {
+                    flex-direction: column;
+                    gap: 5px;
+                    align-items: stretch;
+
+                    .get-data-btn {
+                        margin-right: 0;
+                    }
+
+
+                }
+            }
+        }
+    }
+
+}

@@ -1,0 +1,13 @@
+.map-wrapper {
+    height: 100%;
+    width: 100%;
+
+    .airplane-marker {
+        transform-origin: center center;
+        cursor: pointer;
+
+        &.selected {
+            filter: drop-shadow(0 0 10px red);
+        }
+    }
+}
